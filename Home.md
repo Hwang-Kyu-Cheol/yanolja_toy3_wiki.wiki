@@ -11,7 +11,7 @@
 * [`/itineraries/{id}` - 여정 수정](여정수정)
 
 ## 회원가입, 로그인(Auth)
-* [`/auth/signup` - 회원가입](회원가입)
+* [`/members` - 회원가입](회원가입)
 * [`/auth/login` - 로그인](로그인)
 
 ## 좋아요(Like)
