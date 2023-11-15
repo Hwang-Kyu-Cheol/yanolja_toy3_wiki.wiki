@@ -9,6 +9,7 @@
 ## 여정(Itinerary)
 * [`/itineraries` - 여정 리스트 등록](여정리스트등록)
 * [`/itineraries/{id}` - 여정 수정](여정수정)
+* [`/itineraries/{id}` - 여정 삭제](여정삭제)
 
 ## 회원가입, 로그인(Auth)
 * [`/members` - 회원가입](회원가입)
